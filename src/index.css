@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Poppins", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* App container - dark gradient */
+.app-container {
+  @apply min-h-screen bg-gradient-to-br from-gray-900 via-gray-900 to-zinc-800 text-gray-100 flex items-center justify-center p-4;
+}
+.card {
+  @apply w-full max-w-3xl bg-gray-800/70 backdrop-blur shadow-xl rounded-2xl p-6 sm:p-8 border border-gray-700;
+}
+
+/* Buttons - outlined pill */
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 font-medium transition-transform transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500 focus:ring-offset-gray-900;
+}
+.btn-primary {
+  @apply border border-teal-500 text-teal-300 hover:text-white hover:bg-teal-600/80;
+}
+.btn-secondary {
+  @apply border border-gray-500 text-gray-300 hover:text-white hover:bg-gray-600/50;
+}
+.btn-ghost {
+  @apply border border-transparent text-gray-200 hover:border-gray-600 hover:bg-gray-700/40;
+}
+.btn:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Option emphasis on hover/selected */
+.option-default {
+  @apply font-normal;
+}
+.option-active {
+  @apply font-semibold;
+}
+
+/* Badges */
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium border;
+}
+.badge-category {
+  @apply border-purple-400 text-purple-300 bg-purple-500/10;
+}
+.badge-difficulty {
+  @apply border-teal-400 text-teal-300 bg-teal-500/10 uppercase;
+}
+
+/* Cards grid for results */
+.results-grid {
+  @apply grid gap-4 sm:grid-cols-2;
+}
+.results-card {
+  @apply rounded-xl border border-gray-700 bg-gray-800/60 p-4;
+}
+
+/* Title badge */
+.score-badge {
+  @apply inline-flex items-center justify-center rounded-full bg-teal-600 text-white text-lg font-semibold px-4 py-2 shadow;
+}
